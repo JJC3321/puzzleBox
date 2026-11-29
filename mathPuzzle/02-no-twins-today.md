@@ -6,4 +6,4 @@ It was the first day of class and Mrs. O’Connor had two identical-looking pupi
 
 ## Solution
 
-**They were triplets or whatever amount of  identical siblings.**
+**They were triplets or whatever amount of  identical siblings greater then 2.**
