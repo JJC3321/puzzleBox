@@ -14,7 +14,5 @@ A collection of my solutions to puzzles of all kinds: competitive programming, d
 | [`projectEuler`](./projectEuler) | [Project Euler](https://projecteuler.net/) | Math problems |
 | [`Google’s PuzzleHunt`](./Google’sPuzzleHunt) | [Google's Puzzle Hunt](https://patternmatch.game/) | Logic puzzles |
 
-## Languages
 
-Most solutions are written in C++. Puzzle hunt write-ups are in Markdown.
 
