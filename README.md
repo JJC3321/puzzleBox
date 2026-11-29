@@ -12,7 +12,7 @@ A collection of my solutions to puzzles of all kinds: competitive programming, d
 | [`USACO`](./USACO) | [USACO Training](https://train.usaco.org/) | Competitive programming |
 | [`AOC2025`](./AOC2025) | [Advent of Code 2025](https://adventofcode.com/2025) | Programming puzzles |
 | [`projectEuler`](./projectEuler) | [Project Euler](https://projecteuler.net/) | Math problems |
-| [`Google’sPuzzleHunt`](./Google’sPuzzleHunt) | Google's Puzzle Hunt | Logic puzzles |
+| [`Google’s PuzzleHunt`](./Google’sPuzzleHunt) | Google's Puzzle Hunt | Logic puzzles |
 
 ## Languages
 
