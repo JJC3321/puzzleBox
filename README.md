@@ -1,4 +1,4 @@
-# puzzleBox
+# Puzzle Box
 
 A collection of my solutions to puzzles of all kinds: competitive programming, data structures & algorithms, math problems, and puzzle hunts.
 
