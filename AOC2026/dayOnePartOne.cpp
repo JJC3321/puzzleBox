@@ -26,7 +26,7 @@ int main() {
                 return a.second < b.second;
             });
         }
-        else if(topThree[0].second > x.second){
+        else if(topThree[0].second < x.second){
             topThree[0] = {x.first, x.second};
             sort(topThree.begin(), topThree.end(), [](const auto& a, const auto& b){
                 return a.second < b.second;
